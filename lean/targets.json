@@ -9,5 +9,34 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-230306-CF93-EuclideanRamseyTwentyOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "For every positive dimension and positive spacing ratio whose square is outside $\\{1/4,1/9,2/15,3/4\\}$, there is a coloring avoiding the specified red triples and blue twenty-one-term progressions.",
+          "title": "Twenty-one-term avoidance outside four squared ratios",
+          "value": "Twenty-one-term avoidance outside four squared ratios."
+        },
+        "zh": {
+          "statement": "对每个正维数与平方不属于 $\\{1/4,1/9,2/15,3/4\\}$ 的正间距比，存在同时规避指定红色三项和蓝色二十一项数列的着色。",
+          "title": "排除四个平方比的二十一项规避",
+          "value": "排除四个平方比的二十一项规避。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Hei Chun Leung",
+          "Chi Hoi Yip"
+        ],
+        "locator": "Theorem 1.3, page 2",
+        "path": "README.md",
+        "prior_credit": "The cited paper proves this statement using the methods at the given locator.",
+        "revision": "217e0e7de63b4a1f999a64e76a56f1a4f52caccf",
+        "sha256": "08c8c636853d5be64900903857d68d5d78c81ee865e918172ead14139a9dc80c"
+      },
+      "state": "preparing",
+      "target_digest": "06192bd39c2337d99cb6130d4efbf9c2b80c7da5908f5e5f4141465058abe0e0"
+    }
+  }
 }
