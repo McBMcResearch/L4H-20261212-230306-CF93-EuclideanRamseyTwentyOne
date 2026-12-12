@@ -24,6 +24,30 @@
           "value": "排除四个平方比的二十一项规避。"
         }
       },
+      "review": {
+        "boundary_cases": "Check positive dimensions and lengths and the endpoints included by each exact source definition.",
+        "correspondence": {
+          "conclusion": "For every positive dimension and positive spacing ratio whose square is outside $\\{1/4,1/9,2/15,3/4\\}$, there is a coloring avoiding the specified red triples and blue twenty-one-term progressions.",
+          "correspondence": "The frozen target is the closed declaration ramseyTwentyOne.",
+          "definitions": "Progressions are indexed by their finite length. Squared spacings and circular gaps are those in the cited section.",
+          "hypotheses": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+          "reviewer": "site-review-54A_v_N9J2PUk21DUCC3BUWv5xSGwvQQl1PRMa71yVA",
+          "scope": "Theorem 1.3, page 2",
+          "source_statement": "Theorem 1.3. For every positive integer $n$ and every $\\alpha>0$ satisfying $\\alpha^{2}\\notin\\left\\{\\frac{1}{4},\\frac{1}{9},\\frac{2}{15},\\frac{3}{4}\\right\\},$ we have $\\mathbb{E}^{n}\\not\\to(\\ell_{3},\\alpha\\ell_{21}).$"
+        },
+        "dependencies": "The admitted Mathlib real, finite-set and Euclidean-space definitions.",
+        "domains": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+        "evidence": {
+          "audit_sha256": "75596179a90d4d6f4b345a8f3d31225390052c9b8e2535101ecca6a28414550c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ba7c47a301639bf7f13a54896319ad013c9042806c8ad94a07cacc39d7cd0df3"
+        },
+        "nonvacuity": "The paper specifies nonempty input ranges for the displayed proposition.",
+        "preparer": "site-publication-217e0e7de63b4a1f999a64e76a56f1a4f52caccf",
+        "reviewer": "site-review-54A_v_N9J2PUk21DUCC3BUWv5xSGwvQQl1PRMa71yVA",
+        "source_sha256": "08c8c636853d5be64900903857d68d5d78c81ee865e918172ead14139a9dc80c",
+        "target_digest": "06192bd39c2337d99cb6130d4efbf9c2b80c7da5908f5e5f4141465058abe0e0"
+      },
       "source": {
         "authors": [
           "Hei Chun Leung",
@@ -35,7 +59,7 @@
         "revision": "217e0e7de63b4a1f999a64e76a56f1a4f52caccf",
         "sha256": "08c8c636853d5be64900903857d68d5d78c81ee865e918172ead14139a9dc80c"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "06192bd39c2337d99cb6130d4efbf9c2b80c7da5908f5e5f4141465058abe0e0"
     }
   }
