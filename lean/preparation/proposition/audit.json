@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A ratio of one is included. At a ratio of one half, the exclusion for its square makes the implication inapplicable.",
+      "clause": "source-claim",
+      "conclusion": "All ratios satisfying the exclusions admit two-color avoidance for the red unit triple and the blue twenty-one terms.",
+      "definitions": "Coloring uses Boolean values and a point of the opposite color in every length-three or length-twenty-one progression.",
+      "dependencies": "The formal statement uses real squaring, EuclideanSpace scalar multiplication and witnesses indexed by Fin.",
+      "hypotheses": "The exclusions compare the square of the ratio with one quarter, one ninth, two fifteenths and three quarters.",
+      "nonvacuity": "Take dimension one and ratio one. Both kinds of progression exist in the domain and all four inequalities hold.",
+      "quantifiers": "The ratio is universally quantified over positive reals subject to four exclusions. Each positive natural dimension is included.",
+      "scope_and_credit": "Leung and Yip prove Theorem 1.3. Their stated exclusions delimit the theorem and preserve the four questions on page 8.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ba7c47a301639bf7f13a54896319ad013c9042806c8ad94a07cacc39d7cd0df3",
+  "repository": "lean4human/L4H-20261212-230306-CF93-EuclideanRamseyTwentyOne",
+  "reviewer_operation": "site-review-54A_v_N9J2PUk21DUCC3BUWv5xSGwvQQl1PRMa71yVA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Page 2 Theorem 1.3 excludes precisely four squared ratios. The four inequalities in the Lean proposition preserve that domain and its universal positive-dimension conclusion.",
+  "source_digest": "08c8c636853d5be64900903857d68d5d78c81ee865e918172ead14139a9dc80c",
+  "target_id": "proposition"
+}

@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Theorem 1.3. For every positive integer $n$ and every $\\alpha>0$ satisfying $\\alpha^{2}\\notin\\left\\{\\frac{1}{4},\\frac{1}{9},\\frac{2}{15},\\frac{3}{4}\\right\\},$ we have $\\mathbb{E}^{n}\\not\\to(\\ell_{3},\\alpha\\ell_{21}).$",
+      "id": "source-claim",
+      "lean_fragment": "def ramseyTwentyOne : Prop :=\n  ∀ α : ℝ, 0 < α →\n    α^2 ≠ 1/4 → α^2 ≠ 1/9 → α^2 ≠ 2/15 → α^2 ≠ 3/4 →\n    euclideanRamseyAvoidance 3 21 α",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-217e0e7de63b4a1f999a64e76a56f1a4f52caccf",
+  "reading": {
+    "en": {
+      "contribution": "The proposition freezes the stated conclusion and its applicable range.",
+      "credit": "The cited paper proves this statement using the methods at the given locator.",
+      "motivation": "Twenty-one-term avoidance outside four squared ratios.",
+      "statement": "For every positive dimension and positive spacing ratio whose square is outside $\\{1/4,1/9,2/15,3/4\\}$, there is a coloring avoiding the specified red triples and blue twenty-one-term progressions.",
+      "title": "Twenty-one-term avoidance outside four squared ratios"
+    },
+    "zh": {
+      "contribution": "固定原文结论及其适用范围。",
+      "credit": "原论文在所列位置给出陈述与证明。",
+      "motivation": "排除四个平方比的二十一项规避。",
+      "statement": "对每个正维数与平方不属于 $\\{1/4,1/9,2/15,3/4\\}$ 的正间距比，存在同时规避指定红色三项和蓝色二十一项数列的着色。",
+      "title": "排除四个平方比的二十一项规避"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-230306-CF93-EuclideanRamseyTwentyOne",
+  "review_scope": {
+    "boundary_cases": "Check positive dimensions and lengths and the endpoints included by each exact source definition.",
+    "correspondence": {
+      "conclusion": "For every positive dimension and positive spacing ratio whose square is outside $\\{1/4,1/9,2/15,3/4\\}$, there is a coloring avoiding the specified red triples and blue twenty-one-term progressions.",
+      "correspondence": "The frozen target is the closed declaration ramseyTwentyOne.",
+      "definitions": "Progressions are indexed by their finite length. Squared spacings and circular gaps are those in the cited section.",
+      "hypotheses": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+      "reviewer": "site-review-54A_v_N9J2PUk21DUCC3BUWv5xSGwvQQl1PRMa71yVA",
+      "scope": "Theorem 1.3, page 2",
+      "source_statement": "Theorem 1.3. For every positive integer $n$ and every $\\alpha>0$ satisfying $\\alpha^{2}\\notin\\left\\{\\frac{1}{4},\\frac{1}{9},\\frac{2}{15},\\frac{3}{4}\\right\\},$ we have $\\mathbb{E}^{n}\\not\\to(\\ell_{3},\\alpha\\ell_{21}).$"
+    },
+    "dependencies": "The admitted Mathlib real, finite-set and Euclidean-space definitions.",
+    "domains": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+    "nonvacuity": "The paper specifies nonempty input ranges for the displayed proposition.",
+    "preparer": "site-publication-217e0e7de63b4a1f999a64e76a56f1a4f52caccf",
+    "reviewer": "site-review-54A_v_N9J2PUk21DUCC3BUWv5xSGwvQQl1PRMa71yVA",
+    "source_sha256": "08c8c636853d5be64900903857d68d5d78c81ee865e918172ead14139a9dc80c",
+    "target_digest": "06192bd39c2337d99cb6130d4efbf9c2b80c7da5908f5e5f4141465058abe0e0"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Hei Chun Leung",
+      "Chi Hoi Yip"
+    ],
+    "locator": "Theorem 1.3, page 2",
+    "path": "README.md",
+    "prior_credit": "The cited paper proves this statement using the methods at the given locator.",
+    "revision": "217e0e7de63b4a1f999a64e76a56f1a4f52caccf",
+    "sha256": "08c8c636853d5be64900903857d68d5d78c81ee865e918172ead14139a9dc80c"
+  },
+  "source_digest": "08c8c636853d5be64900903857d68d5d78c81ee865e918172ead14139a9dc80c",
+  "sources": {
+    "README.md": {
+      "sha256": "08c8c636853d5be64900903857d68d5d78c81ee865e918172ead14139a9dc80c"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef euclideanRamseyAvoidance (redLength blueLength : ℕ) (blueSpacing : ℝ) : Prop :=\n  ∀ n : ℕ, 0 < n →\n    ∃ color : EuclideanSpace ℝ (Fin n) → Bool,\n      (∀ a d, ‖d‖ = 1 → ∃ j : Fin redLength, color (a + j.val • d) = false) ∧\n      (∀ a d, ‖d‖ = blueSpacing → ∃ j : Fin blueLength, color (a + j.val • d) = true)\n\ndef ramseyTwentyOne : Prop :=\n  ∀ α : ℝ, 0 < α →\n    α^2 ≠ 1/4 → α^2 ≠ 1/9 → α^2 ≠ 2/15 → α^2 ≠ 3/4 →\n    euclideanRamseyAvoidance 3 21 α\n\ndef wishpool_target_prop : Prop :=\n  ramseyTwentyOne\n",
+    "state": "preparing",
+    "target_digest": "06192bd39c2337d99cb6130d4efbf9c2b80c7da5908f5e5f4141465058abe0e0"
+  },
+  "target_id": "proposition"
+}
